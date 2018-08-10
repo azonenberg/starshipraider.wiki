@@ -1,1 +1,1 @@
-QTH-030 on IO card for connecting to [[Probe card]]
+QTH-030 on IO card for connecting to [[probe cards]]
