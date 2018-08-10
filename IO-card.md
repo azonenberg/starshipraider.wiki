@@ -4,3 +4,5 @@ Connectors:
 
 List of IO cards:
 * [[Wide range digital IO card]]
+
+I2C descriptor EEPROM at 8'ha0
