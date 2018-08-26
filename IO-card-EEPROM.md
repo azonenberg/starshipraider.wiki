@@ -1,0 +1,1 @@
+The I/O card EEPROM is a 4K bit (512 byte) EEPROM mounted on each [[I/O card|IO-card]]
