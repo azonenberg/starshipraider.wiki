@@ -27,3 +27,7 @@
 * Samtec Q-strip to probe board
 * Screw holes/standoffs to mate to probe board (and possibly host board too)
 * TBD connector to coaxial 1K ohm resistive probes
+
+# EEPROM stuff
+
+* [[EEPROM design]]
